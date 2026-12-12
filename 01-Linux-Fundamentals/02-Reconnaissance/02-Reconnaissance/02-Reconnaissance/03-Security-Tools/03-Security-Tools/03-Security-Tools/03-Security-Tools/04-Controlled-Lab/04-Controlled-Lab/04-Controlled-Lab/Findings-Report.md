@@ -17,10 +17,10 @@ This report documents the observations from the controlled reconnaissance lab.
 - Local web application security testing
 
 ## 4. Observations
-Practical observations will be recorded after performing each activity.
+The module covers Linux fundamentals, reconnaissance techniques, DNS enumeration, and the features and applications of essential cybersecurity tools. The documentation provides an overview of the tools and their role in security assessment.
 
 ## 5. Evidence
-Screenshots and tool outputs will be added as supporting evidence.
+The GitHub repository contains the documentation files, including Linux fundamentals, reconnaissance concepts, security tool descriptions, and controlled lab procedures.
 
 ## 6. Conclusion
 The controlled lab provides an opportunity to understand reconnaissance techniques and security testing tools.
