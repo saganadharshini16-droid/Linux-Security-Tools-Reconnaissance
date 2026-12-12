@@ -30,10 +30,10 @@ This repository documents the practical activities and objectives of Module 02, 
 Authorized local testing environment.
 
 ### Methodology
-The module activities will be documented through practical exercises, observations, screenshots, and findings.
+The module was completed through Linux fundamentals documentation, reconnaissance techniques, DNS information gathering, and exploration of essential security tools. A controlled lab environment was used to understand the practical workflow and document the activities.
 
 ### Results
-Practical results and observations will be added after completing the lab activities.
+The Module 02 documentation and GitHub repository were successfully completed. The project covers Linux fundamentals, passive and active reconnaissance, DNS enumeration, Nmap, Wireshark, Burp Suite, OWASP ZAP, and controlled reconnaissance lab procedures.
 
 ### Conclusion
 This project provides practical exposure to Linux fundamentals, reconnaissance concepts, and commonly used security tools.
